@@ -1,0 +1,101 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Satyam Kumar Gupta</title>
+  <meta name="description" content="Projects by Satyam Kumar Gupta — AI, computer vision, and applied ML." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="index.html">SKG</a>
+    <nav class="nav-links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="research.html">Research</a>
+      <a href="contact.html">Contact</a>
+      <a class="resume-link" href="Satyam Kumar Gupta (Research CV).pdf" download>Resume</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <p>High-impact builds across generative AI, perception, and robust ML.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project">
+          <h3>Data Augmentation for Automated Visual Inspection Using GANs</h3>
+          <p class="muted">Jul 2024</p>
+          <p>Developed DCGAN and Conditional GAN architectures to generate high-quality synthetic images of electrical pins.</p>
+          <p>Addressed class imbalance and improved model performance on imbalanced datasets using synthetic data.</p>
+          <p>Evaluated image quality with FID and SNR; used Inception-v3 for classification and Grad-CAM for explainability.</p>
+          <p class="tags">DCGAN · cGAN · FID · SNR · Grad-CAM</p>
+        </article>
+        <article class="project">
+          <h3>Fusion of 2D LiDAR & RGB Camera for Object Detection</h3>
+          <p class="muted">Apr 2024</p>
+          <p>Fused 2D LiDAR and RGB camera data for autonomous driving perception using the KITTI dataset.</p>
+          <p>Projected LiDAR points onto RGB frames using calibration matrices and removed ground plane with RANSAC.</p>
+          <p>Detected objects with YOLOv5; clustered point clouds using DBSCAN to estimate 3D bounding boxes.</p>
+          <p class="tags">LiDAR · YOLOv5 · RANSAC · DBSCAN</p>
+        </article>
+        <article class="project">
+          <h3>Progressive Federated Dictionary Learning</h3>
+          <p class="muted">Dec 2023</p>
+          <p>Proposed a federated learning approach integrating dictionary learning to handle intra-class variation.</p>
+          <p>Built CNN-based architecture with client-wise curriculum learning and progressive training.</p>
+          <p>Aggregated local dictionaries via averaging to improve global representation quality.</p>
+          <p class="tags">Federated Learning · CNN · Curriculum Learning</p>
+        </article>
+        <article class="project">
+          <h3>Sound–Haptic Classification of Material Texture</h3>
+          <p class="muted">Nov 2023</p>
+          <p>Built a data collection setup for sound and haptic signals across material classes.</p>
+          <p>Segmented signals, applied Fourier transform, and extracted 19 features using Constant-Q filter banks.</p>
+          <p>Applied K-means clustering (60% purity) and KL-divergence for asymmetric divergence analysis.</p>
+          <p class="tags">CQT · K-means · Signal Processing</p>
+        </article>
+        <article class="project">
+          <h3>Handling Noisy Samples for Training Neural Networks (JoCoR)</h3>
+          <p class="muted">Oct 2023</p>
+          <p>Re-implemented JoCoR (Joint Training with Co-Regularization) to handle noisy samples.</p>
+          <p>Trained two networks on the same batch to enforce agreement and computed a joint loss.</p>
+          <p>Demonstrated robustness over state-of-the-art baselines for noisy label training.</p>
+          <p class="tags">JoCoR · Robust ML · Co-Training</p>
+        </article>
+        <article class="project">
+          <h3>SuperLoss for Curriculum Learning</h3>
+          <p class="muted">Aug 2023</p>
+          <p>Implemented SuperLoss on top of standard loss functions to rank samples as easy, medium, and hard.</p>
+          <p>Trained ResNet34 on CIFAR10/100 using curriculum learning for improved training stability.</p>
+          <p>Delivered an extensible training pipeline in PyTorch.</p>
+          <p class="tags">PyTorch · ResNet34 · Curriculum</p>
+        </article>
+        <article class="project">
+          <h3>MEMS Gyroscope Mode-Matched Analysis</h3>
+          <p class="muted">Aug 2022 · ICRAM Conference</p>
+          <p>Simulated and tuned a MEMS tuning fork gyroscope to increase sensitivity for radar applications.</p>
+          <p>Designed an element-based model and performed parametric optimization for drive/sense mode matching.</p>
+          <p>Implemented studies in IntelliSuite 8.9 MEMS utility.</p>
+          <p class="tags">MEMS · IntelliSuite · Parametric Design</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Satyam Kumar Gupta. Built for GitHub Pages.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
